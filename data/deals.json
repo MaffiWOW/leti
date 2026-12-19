@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-18T12:00:00+00:00",
+  "example": true,
+  "deals": [
+    {"origin": "TLL", "origin_name": "Таллинн", "destination": "MIL", "city": "Милан", "country": "Италия", "price": 34, "usual": 140, "saving": 76, "depart": "2027-03-12", "return": "2027-03-16", "transfers": 0, "airline": "", "link": "#deals"},
+    {"origin": "RIX", "origin_name": "Рига", "destination": "ROM", "city": "Рим", "country": "Италия", "price": 38, "usual": 150, "saving": 75, "depart": "2027-03-05", "return": "2027-03-09", "transfers": 0, "airline": "", "link": "#deals"},
+    {"origin": "RIX", "origin_name": "Рига", "destination": "TBS", "city": "Тбилиси", "country": "Грузия", "price": 79, "usual": 260, "saving": 70, "depart": "2027-05-14", "return": "2027-05-21", "transfers": 0, "airline": "", "link": "#deals"},
+    {"origin": "TLL", "origin_name": "Таллинн", "destination": "BCN", "city": "Барселона", "country": "Испания", "price": 59, "usual": 190, "saving": 69, "depart": "2027-04-08", "return": "2027-04-13", "transfers": 0, "airline": "", "link": "#deals"},
+    {"origin": "TLL", "origin_name": "Таллинн", "destination": "LON", "city": "Лондон", "country": "Великобритания", "price": 41, "usual": 130, "saving": 68, "depart": "2027-03-20", "return": "2027-03-23", "transfers": 0, "airline": "", "link": "#deals"},
+    {"origin": "TLL", "origin_name": "Таллинн", "destination": "IST", "city": "Стамбул", "country": "Турция", "price": 89, "usual": 280, "saving": 68, "depart": "2027-04-17", "return": "2027-04-24", "transfers": 1, "airline": "", "link": "#deals"}
+  ]
+}

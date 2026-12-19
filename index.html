@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Лети из Таллинна — дешёвые авиабилеты из Таллинна и Риги</title>
+  <meta name="claude:search" content="Сайт-витрина Telegram-канала с дешёвыми авиабилетами из Таллинна и Риги. Карточки сделок с ценой, обычной ценой и скидкой, фильтр по городу вылета. Светлый дизайн с синими акцентами. Похоже на Jack's Flight Club или Going.">
+  <meta name="description" content="Каждый день проверяем 50+ направлений и публикуем только выгодные авиабилеты из Таллинна и Риги. Бесплатно, на русском.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="logo" href="#top">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+      <span>Лети из Таллинна</span>
+    </a>
+    <nav class="nav">
+      <a href="#deals">Сделки</a>
+      <a href="#how">Как это работает</a>
+      <a class="btn btn--primary js-telegram" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Подписаться в Telegram</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <div class="hero__text">
+      <span class="pill">Из Таллинна и Риги · на русском · бесплатно</span>
+      <h1>Дешёвые авиабилеты каждый день в Telegram</h1>
+      <p class="lead">Мы каждый день проверяем десятки направлений и публикуем только реально выгодные цены — заметно дешевле обычных. Увидел, купил, полетел.</p>
+      <div class="hero__buttons">
+        <a class="btn btn--primary btn--big js-telegram" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Подписаться бесплатно</a>
+        <a class="btn btn--ghost btn--big" href="#deals">Смотреть сделки</a>
+      </div>
+    </div>
+
+    <aside class="post" aria-label="Пример поста из канала">
+      <div class="post__head">
+        <div class="post__avatar" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        </div>
+        <div>
+          <div class="post__name">Лети из Таллинна</div>
+          <div class="post__sub">Telegram-канал</div>
+        </div>
+      </div>
+      <div class="post__body" id="post-body">
+        <strong>Ищем лучшие цены…</strong>
+      </div>
+    </aside>
+  </section>
+
+  <section class="deals" id="deals">
+    <div class="wrap">
+      <div class="deals__head">
+        <div>
+          <h2>Сделки этой недели</h2>
+          <p class="muted" id="updated">Загружаем цены…</p>
+        </div>
+        <div class="filters" role="group" aria-label="Город вылета">
+          <button type="button" class="filter is-active" data-origin="all">Все</button>
+          <button type="button" class="filter" data-origin="TLL">Из Таллинна</button>
+          <button type="button" class="filter" data-origin="RIX">Из Риги</button>
+        </div>
+      </div>
+
+      <p class="notice" id="example-notice" hidden>Сейчас показан пример: цены выдуманы. Настоящие появятся после первого запуска скрипта.</p>
+
+      <div class="cards" id="cards"></div>
+      <p class="empty" id="empty" hidden>Сейчас выгодных билетов нет. Подпишись на канал — пришлём, как только появятся.</p>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how">
+    <h2>Как это работает</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="step__num">1</span>
+        <h3>Проверяем цены каждый день</h3>
+        <p>Скрипт смотрит рейсы из Таллинна и Риги по десяткам направлений на ближайшие месяцы.</p>
+      </div>
+      <div class="step">
+        <span class="step__num">2</span>
+        <h3>Отбираем только выгодное</h3>
+        <p>Показываем билет, только если он заметно дешевле обычной цены на этом маршруте. Никакого спама.</p>
+      </div>
+      <div class="step">
+        <span class="step__num">3</span>
+        <h3>Ты покупаешь сам</h3>
+        <p>Жмёшь на ссылку и покупаешь на сайте продавца. Для тебя цена та же, нам идёт небольшой процент.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <div>
+        <div class="cta__title">Не пропусти следующую сделку</div>
+        <div class="cta__text">Лучшие цены разбирают за пару дней. Подпишись — это бесплатно.</div>
+      </div>
+      <a class="btn btn--light btn--big js-telegram" href="https://t.me/YOUR_CHANNEL" target="_blank" rel="noopener">Открыть Telegram-канал</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <span>© <span id="year">2027</span> Лети из Таллинна</span>
+    <span>Цены меняются — проверяйте перед покупкой. Ссылки на сайте партнёрские.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
