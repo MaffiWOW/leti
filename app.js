@@ -1,6 +1,6 @@
 // ===== Настройки =====
 // Ссылка на твой Telegram-канал (поменяй YOUR_CHANNEL на своё имя канала)
-const TELEGRAM_URL = 'https://t.me/YOUR_CHANNEL';
+const TELEGRAM_URL = 'https://t.me/leti_iz_tallinna';
 
 // Файл со сделками, который создаёт скрипт scripts/fetch_deals.py
 const DEALS_FILE = 'data/deals.json';
