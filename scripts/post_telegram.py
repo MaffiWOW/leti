@@ -27,7 +27,11 @@ from pathlib import Path
 # ===== Правила, чтобы постить только надёжные сделки =====
 
 POST_MIN_SAVING = 40            # в канал — только скидка от 40% (на сайте — от 30%)
-POST_MIN_HISTORY_DAYS = 7       # у маршрута должна быть история цен минимум 7 дней
+POST_MIN_HISTORY_DAYS = 7       # с 7 днями истории «обычная» цена считается точно
+
+# Пока истории меньше 7 дней, «обычная» цена — только оценка, поэтому правила строже:
+NEW_ROUTE_MIN_SAVING = 50       # скидка от 50%
+NEW_ROUTE_MAX_PRICE = 100       # и не дороже 100 € туда-обратно
 MIN_DAYS_BEFORE_DEPARTURE = 7   # вылет не раньше чем через 7 дней (свежие кэш-цены надёжнее)
 MAX_POSTS_PER_RUN = 2           # не больше 2 постов за запуск, чтобы не спамить
 REPOST_AFTER_DAYS = 7           # тот же маршрут снова — не раньше чем через 7 дней...
@@ -128,10 +132,14 @@ def post_et(deal):
 
 def is_reliable(deal, today):
     """Проверки, чтобы в канал попадали только надёжные сделки."""
-    if deal["saving"] < POST_MIN_SAVING:
-        return False
-    if deal.get("history_days", 0) < POST_MIN_HISTORY_DAYS:
-        return False  # «обычная» цена ещё неточная
+    if deal.get("history_days", 0) >= POST_MIN_HISTORY_DAYS:
+        # История есть — обычные правила
+        if deal["saving"] < POST_MIN_SAVING:
+            return False
+    else:
+        # Истории мало — только очень выгодные и дешёвые билеты
+        if deal["saving"] < NEW_ROUTE_MIN_SAVING or deal["price"] > NEW_ROUTE_MAX_PRICE:
+            return False
     if date.fromisoformat(deal["depart"]) < today + timedelta(days=MIN_DAYS_BEFORE_DEPARTURE):
         return False  # слишком скоро — кэш-цена могла уже уйти
     if not deal.get("link", "").startswith("https://"):
