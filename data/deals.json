@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T14:17:00+00:00",
+  "updated": "2026-12-27T14:39:38+00:00",
   "example": false,
   "deals": [
     {
@@ -16,7 +16,7 @@
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W4",
-      "history_days": 7,
+      "history_days": 8,
       "link": "https://www.aviasales.com/search/TLL1301LIS19011?t=W417998392001799915100001385TLLFCOLIS18003393001800441900001590LISFCOTLL_0e5ce16310fcd9aeb437f84b797b6d9a_14492&search_date=25122026&expected_price_uuid=01a2ad9f-bf33-8030-2c6e-f3ed01a1efdb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=88_vNBW2ggQynixFo2zTlg&expected_price_source=share&expected_price_currency=eur&expected_price=165&marker=825083"
     },
     {
@@ -33,25 +33,8 @@
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W6",
-      "history_days": 7,
+      "history_days": 8,
       "link": "https://www.aviasales.com/search/TLL0202ATH07021?t=W418016038001801644900000685TLLBUDATH18020100001802083500001225ATHFCOTLL_7087412fb9a56bcfc694c1d2b9dcc1fa_13767&search_date=25122026&expected_price_uuid=01a2aefc-929b-8040-2944-8c7d8659c3d2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g9jMSjHvMcCNX0kOSlypGQ&expected_price_source=share&expected_price_currency=eur&expected_price=157&marker=825083"
-    },
-    {
-      "origin": "RIX",
-      "origin_name": "Рига",
-      "destination": "ROM",
-      "city": "Рим",
-      "country": "Италия",
-      "price": 54,
-      "usual": 86,
-      "saving": 37,
-      "depart": "2027-01-23",
-      "return": "2027-01-30",
-      "transfers": 0,
-      "return_transfers": 0,
-      "airline": "FR",
-      "history_days": 7,
-      "link": "https://www.aviasales.com/search/RIX2301ROM30011?t=FR18007233001800731100000190RIXFCO18013380001801352700000185FCORIX_077e2f10d6b865a9ec734ca7ab6f96fe_4746&search_date=26122026&expected_price_uuid=01a2b1f5-ae8c-8030-ef66-a5c483bbf70d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZVM4mrAkV1HAOWG1R2kOAQ&expected_price_source=share&expected_price_currency=eur&expected_price=54&marker=825083"
     },
     {
       "origin": "RIX",
@@ -60,14 +43,14 @@
       "city": "Афины",
       "country": "Греция",
       "price": 165,
-      "usual": 258,
-      "saving": 36,
+      "usual": 254,
+      "saving": 35,
       "depart": "2027-02-06",
       "return": "2027-02-08",
       "transfers": 1,
       "return_transfers": 1,
       "airline": "FR",
-      "history_days": 7,
+      "history_days": 8,
       "link": "https://www.aviasales.com/search/RIX0602ATH08021?t=FR18019545001802002200000795RIXSTNLGWATH18020682001802120100000865ATHSTNRIX_51482d83eebeb3d44f208d416e7b1178_14447&search_date=25122026&expected_price_uuid=01a2aca6-77b9-8031-6efe-f69914fa09bb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S7eUNGHCmLR6IWIWEkFvKA&expected_price_source=share&expected_price_currency=eur&expected_price=164&marker=825083"
     }
   ]
