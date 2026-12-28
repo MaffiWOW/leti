@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-27T14:39:38+00:00",
+  "updated": "2026-12-28T17:56:04+00:00",
   "example": false,
   "deals": [
+    {
+      "origin": "TLL",
+      "origin_name": "Таллинн",
+      "destination": "ATH",
+      "city": "Афины",
+      "country": "Греция",
+      "price": 136,
+      "usual": 273,
+      "saving": 50,
+      "depart": "2027-02-02",
+      "return": "2027-02-06",
+      "transfers": 1,
+      "return_transfers": 1,
+      "airline": "W6",
+      "history_days": 9,
+      "link": "https://www.aviasales.com/search/TLL0202ATH06021?t=W418016038001801644900000685TLLBUDATH18019560001801993800000630ATHVCETLL_0f28a90d4fc9884df7de4c9b1ab96c3f_11963&search_date=28122026&expected_price_uuid=01a2bd35-ffdf-8040-a68b-206ba83fafbc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wIFVPBBx9fdbl69vm7jmUQ&expected_price_source=share&expected_price_currency=eur&expected_price=136&marker=825083"
+    },
     {
       "origin": "TLL",
       "origin_name": "Таллинн",
@@ -16,25 +33,8 @@
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W4",
-      "history_days": 8,
+      "history_days": 9,
       "link": "https://www.aviasales.com/search/TLL1301LIS19011?t=W417998392001799915100001385TLLFCOLIS18003393001800441900001590LISFCOTLL_0e5ce16310fcd9aeb437f84b797b6d9a_14492&search_date=25122026&expected_price_uuid=01a2ad9f-bf33-8030-2c6e-f3ed01a1efdb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=88_vNBW2ggQynixFo2zTlg&expected_price_source=share&expected_price_currency=eur&expected_price=165&marker=825083"
-    },
-    {
-      "origin": "TLL",
-      "origin_name": "Таллинн",
-      "destination": "ATH",
-      "city": "Афины",
-      "country": "Греция",
-      "price": 157,
-      "usual": 273,
-      "saving": 42,
-      "depart": "2027-02-02",
-      "return": "2027-02-07",
-      "transfers": 1,
-      "return_transfers": 1,
-      "airline": "W6",
-      "history_days": 8,
-      "link": "https://www.aviasales.com/search/TLL0202ATH07021?t=W418016038001801644900000685TLLBUDATH18020100001802083500001225ATHFCOTLL_7087412fb9a56bcfc694c1d2b9dcc1fa_13767&search_date=25122026&expected_price_uuid=01a2aefc-929b-8040-2944-8c7d8659c3d2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=g9jMSjHvMcCNX0kOSlypGQ&expected_price_source=share&expected_price_currency=eur&expected_price=157&marker=825083"
     },
     {
       "origin": "RIX",
@@ -42,16 +42,16 @@
       "destination": "ATH",
       "city": "Афины",
       "country": "Греция",
-      "price": 165,
-      "usual": 254,
-      "saving": 35,
+      "price": 145,
+      "usual": 249,
+      "saving": 42,
       "depart": "2027-02-06",
       "return": "2027-02-08",
       "transfers": 1,
       "return_transfers": 1,
       "airline": "FR",
-      "history_days": 8,
-      "link": "https://www.aviasales.com/search/RIX0602ATH08021?t=FR18019545001802002200000795RIXSTNLGWATH18020682001802120100000865ATHSTNRIX_51482d83eebeb3d44f208d416e7b1178_14447&search_date=25122026&expected_price_uuid=01a2aca6-77b9-8031-6efe-f69914fa09bb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S7eUNGHCmLR6IWIWEkFvKA&expected_price_source=share&expected_price_currency=eur&expected_price=164&marker=825083"
+      "history_days": 9,
+      "link": "https://www.aviasales.com/search/RIX0602ATH08021?t=FR18019545001802002200000795RIXSTNLGWATH18020682001802120100000865ATHSTNRIX_51482d83eebeb3d44f208d416e7b1178_12788&search_date=28122026&expected_price_uuid=01a2bd43-ca2c-8040-2b58-fe581bafc38f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S7eUNGHCmLR6IWIWEkFvKA&expected_price_source=share&expected_price_currency=eur&expected_price=145&marker=825083"
     }
   ]
 }
