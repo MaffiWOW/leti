@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T15:51:31+00:00",
+  "updated": "2026-12-30T15:18:05+00:00",
   "example": false,
   "deals": [
     {
@@ -16,7 +16,7 @@
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W6",
-      "history_days": 10,
+      "history_days": 11,
       "link": "https://www.aviasales.com/search/TLL1201ATH15011?t=W617997894001799830500000685TLLBUDATH18000069001800091800001415ATHBUDTLL_47c5f9dce7424b2636fe54c06eec32b2_11283&search_date=29122026&expected_price_uuid=01a2c0e3-aa4e-8030-ee30-7a35038b9208&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ORW0I_eTjtlq6ZYVeMyTiw&expected_price_source=share&expected_price_currency=eur&expected_price=129&marker=825083"
     },
     {
@@ -33,25 +33,8 @@
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W4",
-      "history_days": 10,
+      "history_days": 11,
       "link": "https://www.aviasales.com/search/TLL1301LIS19011?t=W417998392001799915100001385TLLFCOLIS18003393001800441900001590LISFCOTLL_0e5ce16310fcd9aeb437f84b797b6d9a_14492&search_date=25122026&expected_price_uuid=01a2ad9f-bf33-8030-2c6e-f3ed01a1efdb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=88_vNBW2ggQynixFo2zTlg&expected_price_source=share&expected_price_currency=eur&expected_price=165&marker=825083"
-    },
-    {
-      "origin": "RIX",
-      "origin_name": "Рига",
-      "destination": "ATH",
-      "city": "Афины",
-      "country": "Греция",
-      "price": 145,
-      "usual": 210,
-      "saving": 31,
-      "depart": "2027-02-06",
-      "return": "2027-02-08",
-      "transfers": 1,
-      "return_transfers": 1,
-      "airline": "FR",
-      "history_days": 10,
-      "link": "https://www.aviasales.com/search/RIX0602ATH08021?t=FR18019545001802002200000795RIXSTNLGWATH18020682001802120100000865ATHSTNRIX_51482d83eebeb3d44f208d416e7b1178_12788&search_date=28122026&expected_price_uuid=01a2bd43-ca2c-8040-2b58-fe581bafc38f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=S7eUNGHCmLR6IWIWEkFvKA&expected_price_source=share&expected_price_currency=eur&expected_price=145&marker=825083"
     },
     {
       "origin": "TLL",
@@ -67,8 +50,8 @@
       "transfers": 0,
       "return_transfers": 0,
       "airline": "W6",
-      "history_days": 10,
-      "link": "https://www.aviasales.com/search/TLL1401BUD16011?t=W617999622001799967300000145TLLBUD18000795001800091800000145BUDTLL_6dd7d91463ce9fcdb741dc5682f4c61b_4549&search_date=28122026&expected_price_uuid=01a2bed3-7ceb-8030-6d06-68381ed1fd46&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbBmbfGGB2F1l0_aDkAyHg&expected_price_source=share&expected_price_currency=eur&expected_price=52&marker=825083"
+      "history_days": 11,
+      "link": "https://www.aviasales.com/search/TLL1401BUD16011?t=W617999622001799967300000145TLLBUD18000795001800091800000145BUDTLL_6dd7d91463ce9fcdb741dc5682f4c61b_4531&search_date=30122026&expected_price_uuid=01a2c448-02a1-8030-a2fe-de521d6d12bd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbBmbfGGB2F1l0_aDkAyHg&expected_price_source=share&expected_price_currency=eur&expected_price=52&marker=825083"
     }
   ]
 }
