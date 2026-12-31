@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:18:05+00:00",
+  "updated": "2026-12-31T15:24:48+00:00",
   "example": false,
   "deals": [
     {
@@ -8,16 +8,33 @@
       "destination": "ATH",
       "city": "Афины",
       "country": "Греция",
-      "price": 129,
-      "usual": 273,
-      "saving": 53,
+      "price": 131,
+      "usual": 272,
+      "saving": 52,
       "depart": "2027-01-12",
       "return": "2027-01-15",
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W6",
-      "history_days": 11,
-      "link": "https://www.aviasales.com/search/TLL1201ATH15011?t=W617997894001799830500000685TLLBUDATH18000069001800091800001415ATHBUDTLL_47c5f9dce7424b2636fe54c06eec32b2_11283&search_date=29122026&expected_price_uuid=01a2c0e3-aa4e-8030-ee30-7a35038b9208&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ORW0I_eTjtlq6ZYVeMyTiw&expected_price_source=share&expected_price_currency=eur&expected_price=129&marker=825083"
+      "history_days": 12,
+      "link": "https://www.aviasales.com/search/TLL1201ATH15011?t=W617997894001799830500000685TLLBUDATH18000069001800091800001415ATHBUDTLL_47c5f9dce7424b2636fe54c06eec32b2_11486&search_date=30122026&expected_price_uuid=01a2c853-02f8-8040-2f59-9509433f557c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ORW0I_eTjtlq6ZYVeMyTiw&expected_price_source=share&expected_price_currency=eur&expected_price=131&marker=825083"
+    },
+    {
+      "origin": "TLL",
+      "origin_name": "Таллинн",
+      "destination": "MIL",
+      "city": "Милан",
+      "country": "Италия",
+      "price": 42,
+      "usual": 73,
+      "saving": 42,
+      "depart": "2027-02-08",
+      "return": "2027-02-22",
+      "transfers": 0,
+      "return_transfers": 0,
+      "airline": "FR",
+      "history_days": 12,
+      "link": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_3726&search_date=31122026&expected_price_uuid=01a2cb93-b408-8030-a4d5-2d773bfeba5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=42&marker=825083"
     },
     {
       "origin": "TLL",
@@ -26,32 +43,15 @@
       "city": "Лиссабон",
       "country": "Португалия",
       "price": 165,
-      "usual": 308,
-      "saving": 46,
+      "usual": 236,
+      "saving": 30,
       "depart": "2027-01-13",
       "return": "2027-01-19",
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W4",
-      "history_days": 11,
+      "history_days": 12,
       "link": "https://www.aviasales.com/search/TLL1301LIS19011?t=W417998392001799915100001385TLLFCOLIS18003393001800441900001590LISFCOTLL_0e5ce16310fcd9aeb437f84b797b6d9a_14492&search_date=25122026&expected_price_uuid=01a2ad9f-bf33-8030-2c6e-f3ed01a1efdb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=88_vNBW2ggQynixFo2zTlg&expected_price_source=share&expected_price_currency=eur&expected_price=165&marker=825083"
-    },
-    {
-      "origin": "TLL",
-      "origin_name": "Таллинн",
-      "destination": "BUD",
-      "city": "Будапешт",
-      "country": "Венгрия",
-      "price": 52,
-      "usual": 74,
-      "saving": 30,
-      "depart": "2027-01-14",
-      "return": "2027-01-16",
-      "transfers": 0,
-      "return_transfers": 0,
-      "airline": "W6",
-      "history_days": 11,
-      "link": "https://www.aviasales.com/search/TLL1401BUD16011?t=W617999622001799967300000145TLLBUD18000795001800091800000145BUDTLL_6dd7d91463ce9fcdb741dc5682f4c61b_4531&search_date=30122026&expected_price_uuid=01a2c448-02a1-8030-a2fe-de521d6d12bd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbBmbfGGB2F1l0_aDkAyHg&expected_price_source=share&expected_price_currency=eur&expected_price=52&marker=825083"
     }
   ]
 }
