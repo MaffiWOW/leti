@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:24:48+00:00",
+  "updated": "2027-01-01T15:53:56+00:00",
   "example": false,
   "deals": [
     {
@@ -16,7 +16,7 @@
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W6",
-      "history_days": 12,
+      "history_days": 13,
       "link": "https://www.aviasales.com/search/TLL1201ATH15011?t=W617997894001799830500000685TLLBUDATH18000069001800091800001415ATHBUDTLL_47c5f9dce7424b2636fe54c06eec32b2_11486&search_date=30122026&expected_price_uuid=01a2c853-02f8-8040-2f59-9509433f557c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ORW0I_eTjtlq6ZYVeMyTiw&expected_price_source=share&expected_price_currency=eur&expected_price=131&marker=825083"
     },
     {
@@ -25,33 +25,16 @@
       "destination": "MIL",
       "city": "Милан",
       "country": "Италия",
-      "price": 42,
-      "usual": 73,
-      "saving": 42,
+      "price": 43,
+      "usual": 71,
+      "saving": 39,
       "depart": "2027-02-08",
       "return": "2027-02-22",
       "transfers": 0,
       "return_transfers": 0,
       "airline": "FR",
-      "history_days": 12,
-      "link": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_3726&search_date=31122026&expected_price_uuid=01a2cb93-b408-8030-a4d5-2d773bfeba5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=42&marker=825083"
-    },
-    {
-      "origin": "TLL",
-      "origin_name": "Таллинн",
-      "destination": "LIS",
-      "city": "Лиссабон",
-      "country": "Португалия",
-      "price": 165,
-      "usual": 236,
-      "saving": 30,
-      "depart": "2027-01-13",
-      "return": "2027-01-19",
-      "transfers": 1,
-      "return_transfers": 1,
-      "airline": "W4",
-      "history_days": 12,
-      "link": "https://www.aviasales.com/search/TLL1301LIS19011?t=W417998392001799915100001385TLLFCOLIS18003393001800441900001590LISFCOTLL_0e5ce16310fcd9aeb437f84b797b6d9a_14492&search_date=25122026&expected_price_uuid=01a2ad9f-bf33-8030-2c6e-f3ed01a1efdb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=88_vNBW2ggQynixFo2zTlg&expected_price_source=share&expected_price_currency=eur&expected_price=165&marker=825083"
+      "history_days": 13,
+      "link": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_3726&search_date=31122026&expected_price_uuid=01a2cb93-b408-8030-a4d5-2d773bfeba5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=825083"
     }
   ]
 }
