@@ -1,7 +1,41 @@
 {
-  "updated": "2027-01-01T15:53:56+00:00",
+  "updated": "2027-01-02T14:38:39+00:00",
   "example": false,
   "deals": [
+    {
+      "origin": "TLL",
+      "origin_name": "Таллинн",
+      "destination": "LON",
+      "city": "Лондон",
+      "country": "Великобритания",
+      "price": 47,
+      "usual": 82,
+      "saving": 43,
+      "depart": "2027-02-12",
+      "return": "2027-02-21",
+      "transfers": 0,
+      "return_transfers": 0,
+      "airline": "FR",
+      "history_days": 14,
+      "link": "https://www.aviasales.com/search/TLL1202LON21021?t=FR18024732001802476740000179TLLSTN18032316001803248700000165STNTLL_2946096b6e9e043670a61a5b2ba564b2_4190&search_date=02012027&expected_price_uuid=01a2d62e-d74d-8031-21e6-8ce5f18a9786&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4xq0kdIvZRjL1UcjuZNIvw&expected_price_source=share&expected_price_currency=eur&expected_price=47&marker=825083"
+    },
+    {
+      "origin": "TLL",
+      "origin_name": "Таллинн",
+      "destination": "MAD",
+      "city": "Мадрид",
+      "country": "Испания",
+      "price": 137,
+      "usual": 224,
+      "saving": 39,
+      "depart": "2027-01-15",
+      "return": "2027-01-16",
+      "transfers": 1,
+      "return_transfers": 1,
+      "airline": "W6",
+      "history_days": 9,
+      "link": "https://www.aviasales.com/search/TLL1501MAD16011?t=FR18000063001800043800000685TLLWAWWMIMAD18001359001800177000000625MADWMIWAWTLL_19edc26e2852706d0f47247cf0d3143b_12121&search_date=01012027&expected_price_uuid=01a2d299-c9a2-8030-66a4-1621afaded83&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gf2VN2mUVo8aJRN2E9-Rpw&expected_price_source=share&expected_price_currency=eur&expected_price=137&marker=825083"
+    },
     {
       "origin": "TLL",
       "origin_name": "Таллинн",
@@ -9,14 +43,14 @@
       "city": "Афины",
       "country": "Греция",
       "price": 131,
-      "usual": 272,
-      "saving": 52,
+      "usual": 214,
+      "saving": 39,
       "depart": "2027-01-12",
       "return": "2027-01-15",
       "transfers": 1,
       "return_transfers": 1,
       "airline": "W6",
-      "history_days": 13,
+      "history_days": 14,
       "link": "https://www.aviasales.com/search/TLL1201ATH15011?t=W617997894001799830500000685TLLBUDATH18000069001800091800001415ATHBUDTLL_47c5f9dce7424b2636fe54c06eec32b2_11486&search_date=30122026&expected_price_uuid=01a2c853-02f8-8040-2f59-9509433f557c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ORW0I_eTjtlq6ZYVeMyTiw&expected_price_source=share&expected_price_currency=eur&expected_price=131&marker=825083"
     },
     {
@@ -25,16 +59,16 @@
       "destination": "MIL",
       "city": "Милан",
       "country": "Италия",
-      "price": 43,
+      "price": 47,
       "usual": 71,
-      "saving": 39,
+      "saving": 34,
       "depart": "2027-02-08",
       "return": "2027-02-22",
       "transfers": 0,
       "return_transfers": 0,
       "airline": "FR",
-      "history_days": 13,
-      "link": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_3726&search_date=31122026&expected_price_uuid=01a2cb93-b408-8030-a4d5-2d773bfeba5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=43&marker=825083"
+      "history_days": 14,
+      "link": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_4153&search_date=01012027&expected_price_uuid=01a2d297-a51c-8030-ac0e-afdbbaa8f634&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=47&marker=825083"
     }
   ]
 }
